@@ -32,13 +32,17 @@
 <img src="https://skillicons.dev/icons?i=python,cpp,mysql,pytorch,tensorflow,keras,sklearn,opencv,numpy,pandas,matplotlib,jupyter,git,github,vscode,anaconda&perline=8" />
 
 <!-- Typing animation: lines are separated by ; and spaces are + -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Computer+Science+Student;Building+a+Mobile+Detection+system;Python+%7C+PyTorch+%7C+OpenCV" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Computer+Science+Student;Built+a+Mobile+Detection+system;Building+BCI+System;Python+%7C+PyTorch+%7C+OpenCV" />
 
 </div>
 
 ---
 
 ## 🙋 ABOUT ME
+
+<table>
+<tr>
+<td width="55%" valign="middle">
 
 ```python
 class Developer:
@@ -52,16 +56,26 @@ class Developer:
         ]
 
     def current_work(self):
-        return "Mobile Detection project"
+        return "BCI system"
 ```
 
-> *"Write one or two sentences here about what drives you and the work you want to do."*
+</td>
+<td width="45%" align="center" valign="middle">
+
+<img src="assets/coding.svg" alt="Developer coding" width="100%"/>
+
+</td>
+</tr>
+</table>
+
+> *"Passionate AI researcher and Computer Vision enthusiast, driven by the idea of making machines perceive and understand the world like humans. My journey in Deep Learning revolves around exploring how visual intelligence can be applied to real-world medical and visual systems."*
 
 ### ✨ Key Highlights
 
 - 🎓 Studying **Computer Science**
 - 🏆 Recipient of the **Prime Minister's Laptop Scheme** (2025)
-- 🚀 Working on a **Mobile Detection** project
+- 🚀 Completed **Mobile Detection** project
+- 🚀 Working on a **EEG-To-Text conversion** project
 - 🧠 Hands-on with **PyTorch, TensorFlow, Keras and OpenCV**
 
 ---
@@ -72,7 +86,7 @@ class Developer:
 $ whoami --status
 → focus    : Mobile Detection
   learning : Deep Learning & Computer Vision
-  building : Mobile detection model
+  building : EEG-TO-Text conversion
   tools    : Python, PyTorch, OpenCV
   collab   : Open to projects & collaboration
 
@@ -135,7 +149,7 @@ $ run detect.py █
 - 🎯 Object detection models
 - 🔭 Deep learning with PyTorch
 - 🚀 Model training and evaluation
-- 🧩 *(add your next topic here)*
+- 🧩 BCI for EEG-To-Text converion
 
 ---
 
@@ -143,10 +157,9 @@ $ run detect.py █
 
 | Project | Description | Tech | Status |
 |:--------|:------------|:-----|:-------|
-| **[Mobile Detection](https://github.com/HaroonGulzar/Phone-Detector)** | Detecting mobile phones using computer vision | Python, OpenCV, PyTorch | ![In Progress](https://img.shields.io/badge/In%20Progress-1f6feb?style=flat-square) |
-| *Your next project* | Short description | Tools | ![Planned](https://img.shields.io/badge/Planned-8b5cf6?style=flat-square) |
+| **[Mobile Detection](https://github.com/HaroonGulzar/Phone-Detector)** | Detecting mobile phones using computer vision | Python, OpenCV, PyTorch | ![Completed](https://img.shields.io/badge/In%20Progress-1f6feb?style=flat-square) |
+| **BCI System**  | Conversion of EEG Based signals to Text form | ML, Neural Networks, Matplotlib,   | ![In Progress](https://img.shields.io/badge/Planned-8b5cf6?style=flat-square) |
 
-<!-- Add more projects by copying the row above and changing the repo link -->
 
 ---
 
@@ -155,7 +168,8 @@ $ run detect.py █
 | Year | Milestone |
 |:----:|:----------|
 | 2025 | 💻 Received a laptop under the **Prime Minister's Laptop Scheme** |
-| 2026 | 🚀 Started the **Mobile Detection** project |
+| 2025 | 🚀 Completed the **Mobile Detection** project |
+| 2025 | 🚀 Working on the **Building EEG-To-Text conversion** project |
 
 ---
 
@@ -170,7 +184,7 @@ $ run detect.py █
 
 ### 🟩 Contribution Graph
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=HaroonGulzar&theme=github-compact&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&hide_border=true" width="100%" />
+<a href="https://github.com/HaroonGulzar"><img src="https://ghchart.rshah.org/1f6feb/HaroonGulzar" alt="HaroonGulzar contribution graph" width="100%"/></a>
 
 </div>
 
