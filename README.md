@@ -157,8 +157,8 @@ $ run detect.py █
 
 | Project | Description | Tech | Status |
 |:--------|:------------|:-----|:-------|
-| **[Mobile Detection](https://github.com/HaroonGulzar/Phone-Detector)** | Detecting mobile phones using computer vision | Python, OpenCV, PyTorch | ![Completed](https://img.shields.io/badge/In%20Progress-1f6feb?style=flat-square) |
-| **BCI System**  | Conversion of EEG Based signals to Text form | ML, Neural Networks, Matplotlib,   | ![In Progress](https://img.shields.io/badge/Planned-8b5cf6?style=flat-square) |
+| **[Mobile Detection](https://github.com/HaroonGulzar/Phone-Detector)** | Detecting mobile phones using computer vision | Python, OpenCV, PyTorch | ![Completed](https://img.shields.io/badge/Completed-1f6feb?style=flat-square) |
+| **BCI System**  | Conversion of EEG Based signals to Text form | ML, Neural Networks, Matplotlib,   | ![In Progress](https://img.shields.io/badge/In20%Progress-8b5cf6?style=flat-square) |
 
 
 ---
